@@ -1,6 +1,6 @@
 # Hi, I'm Aparajita 👋
 
-Final-year B.Tech student in **Computer Science and Engineering (Data Science)** at SMIT, Gangtok. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
+B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
 - 🌱 Always learning: machine learning, LLMs and data analysis
