@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=ML%20%7C%20Deep%20Learning%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=Machine Learning%20%7C%20Data%20Science%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
 </p>
 
 <p align="center">
   <a href="https://aparajita-dev.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=1B3FBF&center=true&vCenter=true&width=560&lines=Machine+Learning+%26+Deep+Learning;LLMs+%26+Data+Analysis;Final-year+B.Tech+student" alt="Typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=1B3FBF&center=true&vCenter=true&width=560&lines=Machine+Learning+%26+Data+Analysis;LLMs+%26+Data+Analysis;Final-year+B.Tech+student" alt="Typing animation"/>
   </a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square" alt="Profile views"/>
-</p>
+</p> -->
 
 ## 👋 About me
 
@@ -48,9 +48,10 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 - 🛡️ **Network intrusion detection on UNSW-NB15**: hybrid CNN, BiLSTM and Multi-Head Attention
 - 🌳 **Tree species image classification**: CNN and EfficientNet at 95% accuracy
 
-<p align="center"><img src="demo.gif.33 PM" width="500" alt="Project demo"/></p>
+<p align="center"><img src="demo.gif.33 PM" width="50" alt="Project demo"/></p>
+![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square)
 
-## 📊 GitHub stats
+<!-- ## 📊 GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=aparajita2024&show_icons=true&hide_border=true" alt="GitHub stats"/>
@@ -58,4 +59,4 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=100&section=footer" width="100%" alt=""/>
-</p>
+</p> -->
