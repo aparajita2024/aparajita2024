@@ -1,27 +1,17 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=Machine Learning%20%7C%20Data%20Science%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%7C%20Data%20Science%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
 </p>
-
 <p align="center">
   <a href="https://aparajita-dev.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=1B3FBF&center=true&vCenter=true&width=560&lines=Machine+Learning+%26+Data+Analysis;LLMs+%26+Data+Analysis;Final-year+B.Tech+student" alt="Typing animation"/>
   </a>
 </p>
 
-<!-- <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square" alt="Profile views"/>
-</p> -->
-
-## 👋 About me
 
 B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
-- 🌱 Always learning: Machine Learning, LLMs and Data Analysis
+- 🌱 Always learning: Machine Learning, LLMs, DevOps and Data Analysis
 - 🌐 Portfolio: [aparajita](https://aparajita-dev.vercel.app)
 - 📫 Email: aparajitasah55@gmail.com
 <!-- - 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah) -->
