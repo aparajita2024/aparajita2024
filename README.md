@@ -48,8 +48,11 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 - 🛡️ **Network intrusion detection on UNSW-NB15**: hybrid CNN, BiLSTM and Multi-Head Attention
 - 🌳 **Tree species image classification**: CNN and EfficientNet at 95% accuracy
 
-<p align="center"><img src="demo.gif.33 PM" width="50" alt="Project demo"/></p>
-![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square)
+<p align="left"><img src="demo.gif.33 PM" width="150" alt="Project demo"/></p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square" alt="Profile views"/>
+</p>
+<!-- ![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square) -->
 
 <!-- ## 📊 GitHub stats
 
