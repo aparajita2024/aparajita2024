@@ -26,7 +26,6 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-"C:\Users\Aparajitasah\Downloads\sticker.33 PM"
 ![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square)
 
 ## Featured projects
