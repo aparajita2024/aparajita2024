@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"><img src="gif.16 PM.ǿ" width="180" alt="Project demo"/></p>
-<p align="center">Hello, fellow tech enthusiasts! Glad you're here</p>
+<p align="center">Hello, fellow tech enthusiasts! Glad you're here🐼</p>
 <p align="left">
 B.Tech student in Computer Science and Engineering (Data Science) at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
