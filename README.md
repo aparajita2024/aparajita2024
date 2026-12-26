@@ -36,4 +36,4 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 
 ## GitHub stats
 
-![Aparajita's GitHub stats](https://github-readme-stats.vercel.app/api?username=aparajita2024&show_icons=true&hide_border=true)
+<!-- ![Aparajita's GitHub stats](https://github-readme-stats.vercel.app/api?username=aparajita2024&show_icons=true&hide_border=true) -->
