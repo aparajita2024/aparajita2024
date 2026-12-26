@@ -7,8 +7,9 @@
   </a>
 </p>
 
-<p align="left"><img src="gif.16 PM.ǿ" width="150" alt="Project demo"/></p>
-<p align="left"> B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
+<p align="left"><img src="gif.16 PM.ǿ" width="150" alt="Project demo"+"B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model."/></p>
+<!-- <p align="left">
+B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model. -->
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
 - 🌱 Always learning: Machine Learning, LLMs, DevOps and Data Analysis
