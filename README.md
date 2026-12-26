@@ -48,11 +48,7 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 - 🛡️ **Network intrusion detection on UNSW-NB15**: hybrid CNN, BiLSTM and Multi-Head Attention
 - 🌳 **Tree species image classification**: CNN and EfficientNet at 95% accuracy
 
-<!--
-## 🎬 Demo
-To add your own GIF: upload it to this repo (for example demo.gif), then remove these comment markers:
-<p align="center"><img src="demo.gif" width="500" alt="Project demo"/></p>
--->
+<p align="center"><img src="demo.gif.33 PM" width="500" alt="Project demo"/></p>
 
 ## 📊 GitHub stats
 
