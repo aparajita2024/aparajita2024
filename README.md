@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=ML%20%7C%20Deep%20Learning%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%7C%20Data%20Science%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
 </p>
 
 <p align="center">
