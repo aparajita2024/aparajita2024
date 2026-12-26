@@ -1,15 +1,29 @@
-# Hi, I'm Aparajita 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=200&section=header&text=Aparajita%20Sah&fontSize=48&fontColor=F7F6F2&animation=fadeIn&fontAlignY=38&desc=ML%20%7C%20Deep%20Learning%20%7C%20LLMs&descSize=18&descAlignY=58" width="100%" alt="Aparajita Sah banner"/>
+</p>
 
+<p align="center">
+  <a href="https://aparajita-dev.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=1B3FBF&center=true&vCenter=true&width=560&lines=Machine+Learning+%26+Deep+Learning;LLMs+%26+Data+Analysis;Final-year+B.Tech+student" alt="Typing animation"/>
+  </a>
+</p>
 
-B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square" alt="Profile views"/>
+</p>
+
+## 👋 About me
+
+Final-year B.Tech student in **Computer Science and Engineering (Data Science)** at SMIT, Gangtok. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
+- 🧪 Research intern at NIT Patna (network intrusion detection) and Cisco BOOST 6.0 cybersecurity trainee
 - 🌱 Always learning: machine learning, LLMs and data analysis
-- 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-portfolio.vercel.app/)
+- 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-dev.vercel.app)
+- 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah)
 - 📫 Email: aparajitasah55@gmail.com
-- ![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square)
-<!-- - 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah) -->
-## Tech I work with
+
+## 🛠️ Tech I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -26,17 +40,27 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<!-- ![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square) -->
+## 🚀 Featured projects
 
-## Featured projects
+- 🌊 **Underwater object detection with side-scan sonar** (ongoing): U-Net, ResNet34 and self-supervised learning, reaching 0.530 IoU and about 0.69 Dice
+- 🏛️ **Government scheme eligibility assistant**: RAG plus a rule engine that never guesses missing information
+- 📄 **Aurum Extract**: LLM-powered document extraction with confidence scores, FastAPI and Streamlit
+- 🧑‍💻 **Real-time multi-face recognition and attendance system**: MTCNN, ArcFace and Linear SVM at 95% accuracy
+- 🛡️ **Network intrusion detection on UNSW-NB15**: hybrid CNN, BiLSTM and Multi-Head Attention
+- 🌳 **Tree species image classification**: CNN and EfficientNet at 95% accuracy
 
-- **Underwater object detection with side-scan sonar** (ongoing): segmentation with U-Net, ResNet34 and self-supervised learning, reaching 0.530 IoU and about 0.69 Dice
-- **Government scheme eligibility assistant**: RAG plus a rule engine that never guesses missing information
-- **Aurum Extract**: LLM-powered document extraction with confidence scores, FastAPI and Streamlit
-- **Real-time multi-face recognition and attendance system**: MTCNN, ArcFace and Linear SVM at 95% accuracy
-- **Network intrusion detection on UNSW-NB15**: hybrid CNN, BiLSTM and Multi-Head Attention
-- **Tree species image classification**: CNN and EfficientNet at 95% accuracy
+<!--
+## 🎬 Demo
+To add your own GIF: upload it to this repo (for example demo.gif), then remove these comment markers:
+<p align="center"><img src="demo.gif" width="500" alt="Project demo"/></p>
+-->
 
-<!-- ## GitHub stats -->
+## 📊 GitHub stats
 
-<!-- ![Aparajita's GitHub stats](https://github-readme-stats.vercel.app/api?username=aparajita2024&show_icons=true&hide_border=true) -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aparajita2024&show_icons=true&hide_border=true" alt="GitHub stats"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3FBF&height=100&section=footer" width="100%" alt=""/>
+</p>
