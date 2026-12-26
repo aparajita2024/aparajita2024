@@ -9,7 +9,7 @@
 
 <p align="left"><img src="gif.16 PM.ǿ" width="150" alt="Project demo"/></p>
 <p align="left">
-B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
+B.Tech student in Computer Science and Engineering (Data Science) at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
 - 🌱 Always learning: Machine Learning, LLMs, DevOps and Data Analysis
@@ -33,6 +33,7 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br>
 
 
 <p align="left">
