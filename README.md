@@ -14,14 +14,13 @@
 
 ## 👋 About me
 
-Final-year B.Tech student in **Computer Science and Engineering (Data Science)** at SMIT, Gangtok. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
+B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
-- 🧪 Research intern at NIT Patna (network intrusion detection) and Cisco BOOST 6.0 cybersecurity trainee
-- 🌱 Always learning: machine learning, LLMs and data analysis
-- 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-dev.vercel.app)
-- 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah)
+- 🌱 Always learning: Machine Learning, LLMs and Data Analysis
+- 🌐 Portfolio: [aparajita](https://aparajita-dev.vercel.app)
 - 📫 Email: aparajitasah55@gmail.com
+<!-- - 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah) -->
 
 ## 🛠️ Tech I work with
 
