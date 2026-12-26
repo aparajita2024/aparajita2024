@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="left"><img src="gif.16 PM" width="150" alt="Project demo"/></p>
+<p align="left"><img src="gif.16 PM.ǿ" width="150" alt="Project demo"/></p>
 <p align="left">
 
 B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
