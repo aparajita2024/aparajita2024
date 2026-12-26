@@ -4,7 +4,7 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
 - 🌱 Always learning: machine learning, LLMs and data analysis
-<!-- - 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-dev.vercel.app) -->
+- 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-portfolio.vercel.app/)
 - 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah)
 - 📫 Email: aparajitasah55@gmail.com
 
