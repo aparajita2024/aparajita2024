@@ -34,6 +34,6 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 - **Network intrusion detection on UNSW-NB15**: hybrid CNN, BiLSTM and Multi-Head Attention
 - **Tree species image classification**: CNN and EfficientNet at 95% accuracy
 
-## GitHub stats
+<!-- ## GitHub stats -->
 
 <!-- ![Aparajita's GitHub stats](https://github-readme-stats.vercel.app/api?username=aparajita2024&show_icons=true&hide_border=true) -->
