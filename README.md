@@ -1,11 +1,12 @@
 # Hi, I'm Aparajita 👋
 
+
 B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim Manipal Institute of Technology. I build machine learning, deep learning and LLM-powered systems, and I like projects where the evaluation is as careful as the model.
 
 - 🔭 Currently working on underwater object detection with side-scan sonar, and a RAG-based government scheme eligibility assistant
 - 🌱 Always learning: machine learning, LLMs and data analysis
-- 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-portfolio.vercel.app/)
-- 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah)
+<!-- - 🌐 Portfolio: [aparajita-dev.vercel.app](https://aparajita-portfolio.vercel.app/)
+- 💼 LinkedIn: [aparajita-sah](https://www.linkedin.com/in/aparajita-sah) -->
 - 📫 Email: aparajitasah55@gmail.com
 
 ## Tech I work with
@@ -24,6 +25,8 @@ B.Tech student in **Computer Science and Engineering (Data Science)** at Sikkim 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![Profile views](https://komarev.com/ghpvc/?username=aparajita2024&label=Profile+views&color=1B3FBF&style=flat-square)
 
 ## Featured projects
 
